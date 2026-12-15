@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candidate Endorsement Questionnaire | Macho Monument Movement</title>
+  <meta name="description" content="Official Downers Grove Candidate Questionnaire for endorsement by the Macho Monument Movement." />
+
+  <!-- Open Graph / Social Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Macho Monument Movement" />
+  <meta property="og:title" content="Official Candidate Questionnaire — Macho Monument Movement" />
+  <meta property="og:description" content="Running for office in Downers Grove? Complete the official Macho Monument Movement questionnaire to be considered for our 2027 candidate endorsement slate." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23110d1a'/%3E%3Crect x='6' y='6' width='52' height='52' rx='10' fill='none' stroke='%23ff007f' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Impact, sans-serif' font-size='28' fill='%23ffea00'%3EMMM%3C/text%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --vhs-black: #0e0a16;
+      --vhs-dark: #191426;
+      --vhs-card: #221b33;
+      --neon-magenta: #ff007f;
+      --neon-cyan: #00f0ff;
+      --neon-gold: #ffea00;
+      --text-white: #fffdf5;
+      --text-muted: #d1c7e3;
+      --line: #4e3f73;
+      --ok: #00ff66;
+      --err: #ff5c8a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--vhs-black);
+      background-image:
+        linear-gradient(rgba(18, 12, 32, 0.95), rgba(18, 12, 32, 0.95)),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0px, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 4px),
+        linear-gradient(90deg, rgba(255, 0, 127, 0.08) 1px, transparent 1px),
+        linear-gradient(0deg, rgba(0, 240, 255, 0.08) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 4px, 40px 40px, 40px 40px;
+      color: var(--text-white);
+      line-height: 1.5;
+      padding: 16px 12px 44px;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 580px;
+      margin: 0 auto;
+      background: var(--vhs-card);
+      border: 3px solid var(--neon-magenta);
+      border-radius: 16px;
+      padding: 18px 18px 28px;
+      box-shadow:
+        0 12px 36px rgba(0, 0, 0, 0.7),
+        0 0 20px rgba(255, 0, 127, 0.25),
+        inset 0 0 15px rgba(0, 240, 255, 0.15);
+    }
+
+    /* Full-Width Logo */
+    .logo-box {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .logo-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 0 8px rgba(255, 234, 0, 0.3));
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'Impact', 'Arial Black', sans-serif;
+      text-transform: uppercase;
+      font-size: clamp(1.65rem, 5.8vw, 2.2rem);
+      letter-spacing: 0.02em;
+      color: var(--neon-gold);
+      text-shadow:
+        2px 2px 0 var(--neon-magenta),
+        -1px -1px 0 var(--neon-cyan);
+      margin-bottom: 12px;
+      line-height: 1.1;
+    }
+
+    /* Intro Box */
+    .intro-box {
+      background: rgba(14, 10, 22, 0.85);
+      border: 2px dashed var(--neon-cyan);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+      color: #e9e3f5;
+    }
+    .intro-box strong {
+      color: var(--neon-gold);
+    }
+
+    /* Section Headers */
+    .sec-head {
+      font-family: 'Impact', 'Arial Black', sans-serif;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--neon-cyan);
+      border-bottom: 1.5px solid var(--line);
+      padding-bottom: 5px;
+      margin: 22px 0 14px;
+    }
+    .sec-head:first-of-type {
+      margin-top: 0;
+    }
+
+    /* Fields */
+    .field {
+      margin-bottom: 14px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 480px) {
+      .grid-2 { grid-template-columns: 1fr; gap: 0; }
+    }
+    label.q-label {
+      display: block;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--text-white);
+      margin-bottom: 5px;
+      line-height: 1.35;
+    }
+    .q-num {
+      color: var(--neon-gold);
+      font-family: 'Impact', 'Arial Black', sans-serif;
+      letter-spacing: 0.03em;
+      margin-right: 4px;
+    }
+    .req {
+      color: var(--neon-magenta);
+    }
+    .hint {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="url"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 2px solid var(--line);
+      border-radius: 7px;
+      font-size: 0.94rem;
+      color: #141218;
+      background: #ffffff;
+      font-family: inherit;
+    }
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 0 3px rgba(0, 240, 255, 0.25);
+    }
+    textarea {
+      min-height: 92px;
+      resize: vertical;
+      line-height: 1.45;
+    }
+
+    /* Radio Cards */
+    .radio-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .radio-opt {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      background: #140f21;
+      border: 2px solid var(--line);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #f3effb;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .radio-opt:hover {
+      border-color: var(--neon-cyan);
+    }
+    .radio-opt input[type="radio"] {
+      margin-top: 3px;
+      accent-color: var(--neon-magenta);
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .radio-opt:has(input:checked) {
+      border-color: var(--neon-gold);
+      background: rgba(255, 0, 127, 0.18);
+      color: #ffffff;
+    }
+
+    /* Submit CTA */
+    .btn-primary {
+      width: 100%;
+      padding: 15px 16px;
+      margin-top: 10px;
+      border: 2px solid var(--neon-gold);
+      border-radius: 8px;
+      background: linear-gradient(180deg, #ff007f 0%, #b30059 100%);
+      color: #fff;
+      font-family: 'Impact', 'Arial Black', sans-serif;
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      box-shadow:
+        0 4px 14px rgba(255, 0, 127, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      transition: transform 0.1s ease, filter 0.15s ease;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    }
+    .btn-primary:hover {
+      filter: brightness(1.15);
+    }
+    .btn-primary:active {
+      transform: translateY(1px);
+    }
+    .btn-primary:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+
+    .status {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-align: center;
+      display: none;
+    }
+    .status.ok {
+      display: block;
+      background: rgba(0, 255, 102, 0.14);
+      border: 1.5px solid var(--ok);
+      color: var(--ok);
+    }
+    .status.err {
+      display: block;
+      background: rgba(255, 92, 138, 0.14);
+      border: 1.5px solid var(--err);
+      color: var(--err);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    footer a {
+      color: var(--neon-gold);
+      font-weight: bold;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="logo-box">
+      <img src="logo.png" alt="Macho Monument Movement Logo" class="logo-img" />
+    </div>
+
+    <h1>Official Candidate Questionnaire.</h1>
+
+    <div class="intro-box">
+      The <strong>Macho Monument Movement</strong> is building a slate of endorsed local candidates who believe in downtown vitality, civic pride, and honoring Downers Grove North Class of 1971 legend <strong>&ldquo;Macho Man&rdquo; Randy Savage</strong>. Fill out the questionnaire below to be considered for our official endorsement.
+    </div>
+
+    <form id="candidateForm">
+      <!-- SECTION 1: CANDIDATE INFO -->
+      <div class="sec-head">Part 1: Candidate &amp; Campaign Info</div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label class="q-label" for="candName">Candidate Full Name <span class="req">*</span></label>
+          <input id="candName" name="name" type="text" placeholder="e.g., Angelo Poffo" required />
+        </div>
+        <div class="field">
+          <label class="q-label" for="candOffice">Office You Are Running For <span class="req">*</span></label>
+          <input id="candOffice" name="office" type="text" placeholder="e.g., Downers Grove Village Commissioner" required />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label class="q-label" for="candEmail">Campaign Email Address <span class="req">*</span></label>
+          <input id="candEmail" name="email" type="email" placeholder="candidate@campaign.com" required />
+        </div>
+        <div class="field">
+          <label class="q-label" for="candSite">Campaign Website</label>
+          <input id="candSite" name="website" type="url" placeholder="https://yourcampaign.com" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="q-label" for="candSocials">Campaign Social Media Pages</label>
+        <span class="hint">List your Facebook, Instagram, X/Twitter, or TikTok handles/links.</span>
+        <input id="candSocials" name="socials" type="text" placeholder="@YourCampaign on IG / Facebook / X" />
+      </div>
+
+      <!-- SECTION 2: THE QUESTIONS -->
+      <div class="sec-head">Part 2: The Macho Endorsement Questions</div>
+
+      <!-- Q1 -->
+      <div class="field">
+        <label class="q-label" for="q1"><span class="q-num">1.</span> What is the name of the greatest village in the western hemisphere? <span class="req">*</span></label>
+        <span class="hint">Hint: It rhymes with &ldquo;Schmowners Schmove.&rdquo;</span>
+        <input id="q1" name="greatestVillage" type="text" placeholder="Your answer..." required />
+      </div>
+
+      <!-- Q2 -->
+      <div class="field">
+        <label class="q-label" for="q2"><span class="q-num">2.</span> What is your greatest strength? <span class="req">*</span></label>
+        <span class="hint">Legislative leadership, budget discipline, or consecutive sit-ups—all valid.</span>
+        <textarea id="q2" name="greatestStrength" placeholder="Tell voters what sets you apart..." required></textarea>
+      </div>
+
+      <!-- Q3 -->
+      <div class="field">
+        <label class="q-label"><span class="q-num">3.</span> Do you support having a 7-foot bronze statue of &ldquo;Macho Man&rdquo; Randy Savage in Downtown Downers Grove? <span class="req">*</span></label>
+        <div class="radio-group">
+          <label class="radio-opt">
+            <input type="radio" name="supportStatue" value="OH YEAH! 100% Yes." required />
+            <span>OH YEAH! 100% Yes.</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="supportStatue" value="Yes, and I want to be at the ribbon cutting." />
+            <span>Yes, and I want to be at the ribbon cutting.</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="supportStatue" value="No (I hate fun and downtown foot traffic)." />
+            <span>No (I hate fun and downtown foot traffic).</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="field">
+        <label class="q-label"><span class="q-num">4.</span> Where is the rightful home for the Macho Monument? <span class="req">*</span></label>
+        <div class="radio-group">
+          <label class="radio-opt">
+            <input type="radio" name="statueLocation" value="North Main Street Train Station Plaza (Downtown)" required />
+            <span>North Main Street Train Station Plaza in Downtown Downers Grove</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="statueLocation" value="Anywhere in Downtown Downers Grove with heavy foot traffic" />
+            <span>Anywhere in Downtown Downers Grove with heavy foot traffic</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="statueLocation" value="Fairview Avenue" />
+            <span>Tucked away on Fairview Avenue</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="field">
+        <label class="q-label" for="q5"><span class="q-num">5.</span> Angelo Poffo set a world record with 6,033 consecutive sit-ups. How many consecutive sit-ups could you do right now if the fate of the Village budget depended on it? <span class="req">*</span></label>
+        <input id="q5" name="situps" type="text" placeholder="Be honest, voters are watching..." required />
+      </div>
+
+      <!-- Q6 -->
+      <div class="field">
+        <label class="q-label" for="q6"><span class="q-num">6.</span> In one sentence, give us your best &ldquo;Macho Man&rdquo; style promo for why Downers Grove voters should elect you: <span class="req">*</span></label>
+        <textarea id="q6" name="machoPromo" placeholder="The cream rises to the top, yeah..." required></textarea>
+      </div>
+
+      <!-- Q7 -->
+      <div class="field">
+        <label class="q-label"><span class="q-num">7.</span> If elected, do you pledge to vote YES on approving the privately funded Macho Monument installation in downtown Downers Grove? <span class="req">*</span></label>
+        <div class="radio-group">
+          <label class="radio-opt">
+            <input type="radio" name="pledgeVote" value="Yes — you have my commitment." required />
+            <span>Yes — you have my commitment.</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="pledgeVote" value="Yes, as long as it requires zero taxpayer dollars (it does!)." />
+            <span>Yes, as long as it requires zero taxpayer dollars (it does!).</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="pledgeVote" value="Undecided / Need more info" />
+            <span>Undecided / Need more info</span>
+          </label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-primary" id="submitBtn">
+        Submit Candidate Questionnaire &rarr;
+      </button>
+
+      <div class="status" id="statusBox"></div>
+    </form>
+
+    <footer>
+      An official endorsement questionnaire from the <a href="https://machomonument.com" target="_blank" rel="noopener">Macho Monument Movement</a> &bull; Downers Grove, IL
+    </footer>
+  </main>
+
+  <script>
+    // =========================================================================
+    // CONFIG: Paste your Google Apps Script Web App URL here to save responses
+    // (If left blank, it falls back to opening a pre-filled email to you)
+    // =========================================================================
+    const SCRIPT_URL = "";
+    const FALLBACK_EMAIL = "machomonument@gmail.com";
+
+    const form = document.getElementById("candidateForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const statusBox = document.getElementById("statusBox");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      const payload = Object.fromEntries(fd.entries());
+      payload.submittedAt = new Date().toISOString();
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Submitting Questionnaire...";
+      statusBox.className = "status";
+      statusBox.textContent = "";
+
+      if (SCRIPT_URL) {
+        try {
+          await fetch(SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          statusBox.textContent = `OH YEAH! Thank you, ${payload.name}. Your questionnaire has been recorded for our 2027 endorsement slate review!`;
+          statusBox.className = "status ok";
+          form.reset();
+        } catch {
+          statusBox.textContent = "Something went wrong submitting—please try again in a moment.";
+          statusBox.className = "status err";
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit Candidate Questionnaire →";
+        }
+      } else {
+        // Fallback: Formats all answers into an email draft if SCRIPT_URL isn't connected yet
+        const subject = encodeURIComponent(`Macho Monument Candidate Questionnaire: ${payload.name} (${payload.office})`);
+        const body = encodeURIComponent(
+          `Candidate Name: ${payload.name}\n` +
+          `Office Sought: ${payload.office}\n` +
+          `Email: ${payload.email}\n` +
+          `Website: ${payload.website || "N/A"}\n` +
+          `Social Media: ${payload.socials || "N/A"}\n\n` +
+          `1. Greatest Village in the Western Hemisphere: ${payload.greatestVillage}\n` +
+          `2. Greatest Strength: ${payload.greatestStrength}\n` +
+          `3. Support Randy Savage Statue Downtown?: ${payload.supportStatue}\n` +
+          `4. Rightful Home for the Monument: ${payload.statueLocation}\n` +
+          `5. Consecutive Sit-Ups: ${payload.situps}\n` +
+          `6. Macho Man Promo: ${payload.machoPromo}\n` +
+          `7. Pledge to Vote YES: ${payload.pledgeVote}`
+        );
+        window.location.href = `mailto:${FALLBACK_EMAIL}?subject=${subject}&body=${body}`;
+        statusBox.textContent = `Opening your email client to send your completed questionnaire—thank you, ${payload.name}!`;
+        statusBox.className = "status ok";
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Submit Candidate Questionnaire →";
+      }
+    });
+  </script>
+</body>
+</html>
