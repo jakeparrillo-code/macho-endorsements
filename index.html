@@ -343,7 +343,7 @@
       <!-- Q2 -->
       <div class="field">
         <label class="q-label" for="q2"><span class="q-num">2.</span> What is your greatest strength? <span class="req">*</span></label>
-        <span class="hint">Legislative leadership, budget discipline, or consecutive sit-ups.  They're all valid.</span>
+        <span class="hint">Legislative leadership, budget discipline, or consecutive sit-ups—all valid.</span>
         <textarea id="q2" name="greatestStrength" placeholder="Tell voters what sets you apart..." required></textarea>
       </div>
 
@@ -352,12 +352,8 @@
         <label class="q-label"><span class="q-num">3.</span> Do you support having a 7-foot bronze statue of &ldquo;Macho Man&rdquo; Randy Savage in Downtown Downers Grove? <span class="req">*</span></label>
         <div class="radio-group">
           <label class="radio-opt">
-            <input type="radio" name="supportStatue" value="OH YEAH! 100% Yes." required />
-            <span>OH YEAH! 100% Yes.</span>
-          </label>
-          <label class="radio-opt">
-            <input type="radio" name="supportStatue" value="Yes, and I want to be at the ribbon cutting." />
-            <span>Yes, and I want to be at the ribbon cutting.</span>
+            <input type="radio" name="supportStatue" value="OH YEAH! 100% Yes. I'll be at the unveiling." required />
+            <span>OH YEAH! 100% Yes. I'll be at the unveiling.</span>
           </label>
           <label class="radio-opt">
             <input type="radio" name="supportStatue" value="No (I hate fun and downtown foot traffic)." />
@@ -377,10 +373,6 @@
           <label class="radio-opt">
             <input type="radio" name="statueLocation" value="Anywhere in Downtown Downers Grove with heavy foot traffic" />
             <span>Anywhere in Downtown Downers Grove with heavy foot traffic</span>
-          </label>
-          <label class="radio-opt">
-            <input type="radio" name="statueLocation" value="Fairview Avenue" />
-            <span>Tucked away on Fairview Avenue</span>
           </label>
         </div>
       </div>
@@ -402,12 +394,8 @@
         <label class="q-label"><span class="q-num">7.</span> If elected, do you pledge to vote YES on approving the privately funded Macho Monument installation in downtown Downers Grove? <span class="req">*</span></label>
         <div class="radio-group">
           <label class="radio-opt">
-            <input type="radio" name="pledgeVote" value="Yes — you have my commitment." required />
+            <input type="radio" name="pledgeVote" value="Yes. I'm in. You have my commitment." required />
             <span>Yes. I'm in. You have my commitment.</span>
-          </label>
-          <label class="radio-opt">
-            <input type="radio" name="pledgeVote" value="Yes, as long as it requires zero taxpayer dollars (it does!)." />
-            <span>Yes, but, something something something (like...as long as it requires zero taxpayer dollars (it does!).</span>
           </label>
           <label class="radio-opt">
             <input type="radio" name="pledgeVote" value="Undecided / Need more info" />
@@ -430,10 +418,9 @@
 
   <script>
     // =========================================================================
-    // CONFIG: Paste your Google Apps Script Web App URL here to save responses
-    // (If left blank, it falls back to opening a pre-filled email to you)
+    // CONFIG: Google Apps Script Web App URL (connected to your Google Sheet)
     // =========================================================================
-    const SCRIPT_URL = "";
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxivbN2ewXk0Q_C6uMQx9mKv6IUfcOzcOp3f4liqWy8Eoc0KCtkXi69bmu9UsT5mQGw/exec";
     const FALLBACK_EMAIL = "machomonument@gmail.com";
 
     const form = document.getElementById("candidateForm");
